@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234857-408D-TarskiExponentialFunctionProblem",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d81593b0ac304902eaf1b70ee48de3590fb2574323f70235aa6e7f11f23aa882",
+      "source": {
+        "revision": "4e03e2b0e82fcf4758cbd06ed82f0c2a0b78f09c",
+        "path": "README.md",
+        "sha256": "4a6bbe273fe107a15e6675d4069bd9f877cba58c73b583ca530391d8cc98a421",
+        "authors": [
+          "Alfred Tarski"
+        ],
+        "locator": "Section 3, printed page 45, paragraph beginning “In other cases, by introducing a new symbol”, where Tarski asks about adding a fixed-base real exponential function.",
+        "prior_credit": "Tarski posed the fixed-base exponential decision problem and proved decidability for the ordered real field. Macintyre and Wilkie established decidability for the real exponential field under the real form of Schanuel’s conjecture. Berarducci and Gallinaro recovered that conditional result through an axiomatization."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\mathbb{R}_{\\exp}=(\\mathbb{R},0,1,+,\\cdot,-,\\le,\\exp)$ be the ordered field of real numbers with the full real exponential function $\\exp(x)=e^x$.\n\nIs the complete first-order theory of $\\mathbb{R}_{\\exp}$ decidable? In other words, is there one algorithm that halts on every input sentence and answers yes exactly when that sentence is true in $\\mathbb{R}_{\\exp}$?\n\nEquivalently, write $\\ulcorner\\varphi\\urcorner$ for the effective natural-number code of a sentence. Is the following set computable?\n$$\n\\bigl\\{\\ulcorner\\varphi\\urcorner\\in\\mathbb{N}:\\ \\varphi\\text{ is a first-order sentence and }\\mathbb{R}_{\\exp}\\models\\varphi\\bigr\\}.\n$$",
+          "title": "Tarski’s exponential function problem",
+          "value": "The formal statement makes precise whether the ordered real field remains decidable when its language includes unrestricted real exponentiation. It fixes the input syntax and the meaning of an algorithm deciding truth."
+        },
+        "zh": {
+          "statement": "设 $\\mathbb{R}_{\\exp}=(\\mathbb{R},0,1,+,\\cdot,-,\\le,\\exp)$ 为配备实指数函数 $\\exp(x)=e^x$ 的有序实数域。指数函数的定义域是全体实数。\n\n$\\mathbb{R}_{\\exp}$ 的完备一阶理论是否可判定？也就是说，是否存在一个算法，对每个输入语句都能停机，并且恰好在该语句在 $\\mathbb{R}_{\\exp}$ 中为真时回答「是」？\n\n等价地，用 $\\ulcorner\\varphi\\urcorner$ 表示语句的有效自然数编码。下列集合是否可计算？\n$$\n\\bigl\\{\\ulcorner\\varphi\\urcorner\\in\\mathbb{N}:\\ \\varphi\\text{ 是一阶语句且 }\\mathbb{R}_{\\exp}\\models\\varphi\\bigr\\}.\n$$",
+          "title": "塔斯基指数函数问题",
+          "value": "这一形式化题目问的是，在有序实数域的语言中加入定义在全体实数上的指数函数后，其一阶理论是否仍可判定。它明确了算法接收哪些语句，以及怎样才算判定了这些语句的真假。"
+        }
+      }
+    }
+  }
 }
